@@ -1,0 +1,835 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: auto;
+}
+
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+
+    background: #f6f7fb;
+
+    color: #14213d;
+
+    line-height: 1.5;
+}
+
+
+button {
+    font-family: inherit;
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.container {
+    width: min(1200px, calc(100% - 40px));
+
+    margin: auto;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.top-header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid #e5e7ef;
+
+    padding: 18px 0;
+}
+
+
+.header-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    flex-shrink: 0;
+}
+
+
+.brand-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #ec2776,
+        #ff5c9b
+    );
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 8px 22px rgba(236, 39, 118, 0.22);
+}
+
+
+.brand h1 {
+
+    font-size: 24px;
+
+    line-height: 1.1;
+
+    font-weight: 800;
+
+    color: #14213d;
+}
+
+
+.brand p {
+
+    margin-top: 3px;
+
+    color: #6d7890;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   STATIC NAVIGATION
+===================================================== */
+
+.main-nav {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 8px;
+}
+
+
+.nav-item {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 14px;
+
+    border: 1px solid #e2e6ee;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #14213d;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    cursor: default;
+
+    user-select: none;
+
+    pointer-events: none;
+}
+
+
+/*
+   Home only looks selected.
+   It is NOT clickable.
+*/
+
+.nav-item.active {
+
+    background: #ec2776;
+
+    border-color: #ec2776;
+
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.main-content {
+
+    padding-top: 48px;
+
+    padding-bottom: 70px;
+}
+
+
+/* =====================================================
+   EVENT SECTION
+===================================================== */
+
+.event-section {
+
+    margin-bottom: 70px;
+}
+
+
+/* =====================================================
+   SECTION HEADING
+===================================================== */
+
+.section-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-bottom: 25px;
+}
+
+
+.section-icon {
+
+    width: 58px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e5ed;
+
+    border-radius: 16px;
+
+    font-size: 27px;
+
+    box-shadow:
+        0 8px 25px rgba(20, 33, 61, 0.06);
+}
+
+
+.section-heading span {
+
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #ec2776;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+.section-heading h2 {
+
+    font-size: 30px;
+
+    font-weight: 800;
+
+    color: #14213d;
+}
+
+
+/* =====================================================
+   EVENT GRID
+===================================================== */
+
+.event-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+}
+
+
+/* =====================================================
+   EVENT CARD
+===================================================== */
+
+.event-card {
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e5ed;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(20, 33, 61, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.event-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 18px 42px rgba(20, 33, 61, 0.11);
+}
+
+
+/* =====================================================
+   EVENT IMAGES
+===================================================== */
+
+/* =====================================================
+   EVENT IMAGES
+   FULL IMAGE - NO CROPPING / NO OVERLAP
+===================================================== */
+
+.event-image {
+    height: 235px;
+
+    background-position: center center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    background-color: #ffffff;
+}
+
+
+/* =====================================================
+   WORKSHOP IMAGES
+===================================================== */
+
+.workshop-img-1 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-perfumery-workshop-ahmedabad-0-2026-3-19-t-10-39-5.jpg");
+}
+
+
+.workshop-img-2 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-paint-like-picasso-ahmedabad-0-2026-5-13-t-16-55-18.jpg");
+}
+
+
+.workshop-img-3 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-pichwai-art-workshop-ahmedabad-0-2026-5-26-t-12-26-20.jpg");
+}
+
+
+/* =====================================================
+   COMEDY IMAGES
+===================================================== */
+
+.comedy-img-1 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kal-ki-chinta-nahi-karta-ft-ravi-gupta-0-2026-6-20-t-16-0-28.jpg");
+}
+
+
+.comedy-img-2 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-swati-sachdeva-live-india-tour-0-2026-6-8-t-12-8-15.jpg");
+}
+
+
+.comedy-img-3 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-chirag-panjwani-live-0-2026-7-9-t-18-15-57.jpg");
+}
+
+
+/* =====================================================
+   MUSIC IMAGES
+===================================================== */
+
+.music-img-1 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-krushnamrut-a-journey-of-music-poetry-bhakti-0-2026-8-5-t-13-48-11.jpg");
+}
+
+
+.music-img-2 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-jamming-night-0-2026-6-17-t-3-44-40.jpg");
+}
+
+
+.music-img-3 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-beatland-music-fest-0-2026-7-17-t-14-48-10.jpg");
+}
+
+
+/* =====================================================
+   NAVRATRI IMAGES
+===================================================== */
+
+.navratri-img-1 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-sacred-raas-ahmedabad-0-2026-8-1-t-12-52-29.jpg");
+}
+
+
+.navratri-img-2 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kum-kum-pagla-0-2026-7-7-t-11-45-59.jpg");
+}
+
+
+.navratri-img-3 {
+    background-image:
+        url("https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-rang-morla-ft-aditya-gadhvi-0-2026-7-13-t-19-42-2.jpg");
+}
+
+/* =====================================================
+   EVENT CONTENT
+===================================================== */
+
+.event-content {
+
+    padding: 22px;
+}
+
+
+/* =====================================================
+   CATEGORY BADGES
+===================================================== */
+
+.category-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    min-height: 34px;
+
+    padding: 0 14px;
+
+    border-radius: 50px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+
+.category-badge.workshop {
+
+    background: #eaf1ff;
+
+    color: #315bb5;
+}
+
+
+.category-badge.comedy {
+
+    background: #ffe7f1;
+
+    color: #d91d67;
+}
+
+
+.category-badge.music {
+
+    background: #eee9ff;
+
+    color: #6347bd;
+}
+
+
+.category-badge.navratri {
+
+    background: #fff0c9;
+
+    color: #a35a00;
+}
+
+
+/* =====================================================
+   EVENT TITLE
+===================================================== */
+
+.event-content h3 {
+
+    margin-top: 14px;
+
+    margin-bottom: 10px;
+
+    color: #14213d;
+
+    font-size: 20px;
+
+    line-height: 1.3;
+
+    font-weight: 800;
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.description {
+
+    min-height: 66px;
+
+    color: #65718a;
+
+    font-size: 14px;
+
+    line-height: 1.55;
+}
+
+
+/* =====================================================
+   EVENT INFORMATION
+===================================================== */
+
+.event-info {
+
+    margin-top: 18px;
+
+    padding-top: 16px;
+
+    border-top: 1px solid #edf0f5;
+}
+
+
+.event-info p {
+
+    margin-bottom: 8px;
+
+    color: #4f5c74;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+
+.event-info p:last-child {
+
+    margin-bottom: 0;
+}
+
+
+/* =====================================================
+   CARD BOTTOM
+===================================================== */
+
+.card-bottom {
+
+    margin-top: 20px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid #edf0f5;
+}
+
+
+.available {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #129447;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* =====================================================
+   BOOK EVENT
+   STATIC / DISABLED
+===================================================== */
+
+.event-button {
+
+    width: 100%;
+
+    height: 46px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #ec2776;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    cursor: not-allowed;
+
+    opacity: 0.92;
+
+    pointer-events: none;
+}
+
+
+.event-button:disabled {
+
+    opacity: 0.92;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   NAVRATRI
+===================================================== */
+
+.navratri-section {
+
+    margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+
+    padding: 28px 20px;
+
+    text-align: center;
+
+    background: #14213d;
+
+    color: #aeb9d0;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .event-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE NAVIGATION
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .header-inner {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .main-nav {
+
+        width: 100%;
+
+        justify-content: flex-start;
+
+        overflow-x: auto;
+
+        padding-bottom: 3px;
+    }
+
+
+    .nav-item {
+
+        flex-shrink: 0;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .container {
+
+        width: min(
+            100% - 24px,
+            1200px
+        );
+    }
+
+
+    .top-header {
+
+        padding: 16px 0;
+    }
+
+
+    .brand-icon {
+
+        width: 42px;
+
+        height: 42px;
+
+        border-radius: 12px;
+    }
+
+
+    .brand h1 {
+
+        font-size: 21px;
+    }
+
+
+    .brand p {
+
+        font-size: 10px;
+    }
+
+
+    .main-content {
+
+        padding-top: 30px;
+    }
+
+
+    .event-section {
+
+        margin-bottom: 48px;
+    }
+
+
+    .section-heading {
+
+        margin-bottom: 18px;
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 25px;
+    }
+
+
+    .section-icon {
+
+        width: 50px;
+
+        height: 50px;
+
+        font-size: 23px;
+    }
+
+
+    .event-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+
+    .event-image {
+
+        height: 220px;
+    }
+
+
+    .event-content {
+
+        padding: 19px;
+    }
+
+
+    .description {
+
+        min-height: auto;
+    }
+
+}
